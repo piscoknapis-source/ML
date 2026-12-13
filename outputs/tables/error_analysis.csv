@@ -1,0 +1,2 @@
+﻿raw_message,cleaned_text,label,predicted_label,decision_score,prob_judol,error_type
+VIP 500 RIBU,vip 500 ribu,1,0,-1.0959578926552118,0.25049802945184746,False Negative (FN)

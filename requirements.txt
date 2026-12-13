@@ -1,0 +1,14 @@
+pandas
+numpy
+openpyxl
+scikit-learn
+matplotlib
+seaborn
+wordcloud
+PySastrawi
+joblib
+imbalanced-learn
+streamlit
+jupyter
+nbconvert
+ipykernel

@@ -1,0 +1,5 @@
+﻿tahap,jumlah_baris,normal,judol
+Dataset awal (mentah),6350,3163.0,3187.0
+Setelah hapus komentar kosong/NaN,6348,3161.0,3187.0
+Setelah hapus teks kosong pasca-preprocessing,6207,,
+Setelah deduplikasi teks bersih (final),2421,2391.0,30.0
